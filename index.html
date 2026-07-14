@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--MENU-->
+    <div id="menu" class="menu">
+        <h1>🐍 jogo da cobrinha</h1>
+        <p>Use as setas do teclado para jogar!</p>
+        <button id="start">▶ jogar</button>
+    </div>
+
+    <!--AREA DO JOGO-->
+    <div id="gameArea" class="game-area" style="display: none;">
+        <h1>🐍 jogo da cobrinha</h1>
+
+        <div class="placar">
+            pontuação:
+            <span id="score">0</span>
+        </div>
+
+        <canvas id="game" width="400" height="400"></canvas>
+        <p class="info"> 
+            use as setas do seu teclado para mover
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

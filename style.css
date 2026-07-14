@@ -1,0 +1,103 @@
+/*RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(135deg,#2d1988,#2d1988);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MENU */
+.menu{
+    width: 430px;
+    background-color: #2d1995;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0,225,153,.45);
+}
+
+.menu h1{
+    color: rgb(155, 226, 22);
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.menu p{
+    color: #a9e012;
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 28px;
+}
+
+/* BOTAO */
+button{
+    background: #a9e012;
+    color: #2d1995;
+    border: none;
+    padding: 15px 45px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+button:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #a9e012;
+}
+
+/* AREA DO JOGO */
+.game-area{
+    display:none;
+    text-align:center
+}
+
+/*titulo*/
+.game-area h1{ /* <- corrigido aqui */
+    color:#a9e012;
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+/*PLACAR*/
+.placar{
+    color: aliceblue;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+/*CANVAS*/
+canvas{
+    background: #1d2504;
+    border: 4px solid #487c66;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,255,153,.6);
+}
+
+/*TEXTO*/
+.info{
+    color: aliceblue;
+    margin-top: 18px;
+    font-size: 16px
+}
+
+/*responsivo*/
+@media(max-width:500px){
+    .menu{
+        width: 95%;
+        padding: 25px;
+    }
+    canvas {
+        width: 320px;
+        height: 320px;
+    }
+}
